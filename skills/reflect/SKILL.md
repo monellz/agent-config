@@ -14,4 +14,4 @@ Keep a finding only if it will still hold in six months, would change what a fut
 
 Present Accepted (problem, proposal, skill), Rejected (reason) and Backlog, and wait for approval before editing any skill.
 
-Personal skills live in `~/.local/share/agent-skills/skills/<skill>/`, a git clone of the skills repo. `~/.claude/skills/<skill>` links there, so edit the clone. Never edit a skill under `plugins/cache/`. To change a plugin skill, copy its folder into the clone first and edit the copy. Before approval, show each destination path. After approval, edit and commit in the clone. Never open a PR or push.
+Personal skills live in `~/.local/share/agent-config/skills/<skill>/`, a git clone of the agent-config repo. `~/.claude/skills/<skill>` links there, so edit the clone. Never edit a skill under `plugins/cache/`. To change a plugin skill, copy its folder into the clone first and edit the copy. Before approval, show each destination path. After approval, edit and commit in the clone. Never open a PR or push.

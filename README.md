@@ -1,8 +1,9 @@
-# skills
+# agent-config
 
-给 Claude Code 和 Codex 用的 agent skills。
+Claude Code 和 Codex 的个人配置：全局指令和 agent skills。
 
-每个技能是 `skills/<名字>/` 下的一个目录，里面至少有一个 `SKILL.md`。
+- `global/AGENTS.md`：全局指令，对所有项目生效。它不放在仓库根目录，因为根目录的 `AGENTS.md` 会被当成本仓库自己的项目指令。
+- `skills/<名字>/`：每个技能一个目录，里面至少有一个 `SKILL.md`。
 
 ## 技能列表
 
@@ -38,16 +39,18 @@
 
 ## 安装
 
-[dotfiles](https://github.com/monellz/dotfiles) 用 chezmoi 把本仓库克隆到 `~/.local/share/agent-skills`，再按下面的方式让各个 agent 读到：
+[dotfiles](https://github.com/monellz/dotfiles) 用 chezmoi 把本仓库克隆到 `~/.local/share/agent-config`，再按下面的方式让各个 agent 读到：
+
+- `~/.codex/AGENTS.md`、`~/.codex-thu/AGENTS.md` 和 `~/.claude/CLAUDE.md` 都是指向 `global/AGENTS.md` 的符号链接。Claude Code 只读 `CLAUDE.md`，所以它的链接用这个名字。
 
 - Claude Code 只读 `~/.claude/skills` 顶层的技能目录。dotfiles 的 `run_after_link-agent-skills.sh` 在每次 `chezmoi apply` 后把每个技能链接到这一层。
 - Codex 会读子目录。`~/.codex/skills/monellz` 和 `~/.codex-thu/skills/monellz` 是指向 `skills/` 的符号链接。
 
-## 修改技能
+## 修改
 
-在 `~/.local/share/agent-skills` 里改，提交，推送。也可以通过 `~/.claude/skills/<名字>` 改，改的是同一个文件。
+在 `~/.local/share/agent-config` 里改，提交，推送。也可以通过 `~/.claude/skills/<名字>` 改，改的是同一个文件。
 
-新技能要建在 `~/.local/share/agent-skills/skills/` 下，再运行 `chezmoi apply`。直接建在 `~/.claude/skills/` 下的目录不在仓库里。
+新技能要建在 `~/.local/share/agent-config/skills/` 下，再运行 `chezmoi apply`。直接建在 `~/.claude/skills/` 下的目录不在仓库里。
 
 其他机器运行 `chezmoi update -R` 拉取。
 
