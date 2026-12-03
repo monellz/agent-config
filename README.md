@@ -16,6 +16,10 @@ Claude Code 和 Codex 的个人配置：全局指令和 agent skills。
 工程：
 
 - `my-principles`：七条工作原则，涉及测量、调试、改动顺序、并发和测试。
+- `my-refactor`：不改行为地重构：先固定行为，先删后改，小步验证，证明行为没变。
+- `my-no-comments`：删掉复述代码、旁白和为绕过问题辩解的注释，并标出注释在掩盖的代码。
+- `my-bug-fix`：先复现，再用排除法找原因，在根因处修复，用同一个复现验证。
+- `my-interrogate`：几个独立的审查者设法弄坏一个改动，只保留跑出来证实的问题。
 - `my-blast-radius`：改动上线前，找出它会在别处弄坏什么。
 - `my-tdd`：先写会失败的回归测试，再修 bug。
 - `my-how`：解释一段代码怎么工作。
@@ -34,6 +38,7 @@ Claude Code 和 Codex 的个人配置：全局指令和 agent skills。
 - `my-recall`：从 Claude Code 和 Codex 的历史会话里恢复工作上下文。
 - `my-reflect`：从当前会话里提炼经验，写回本仓库的技能。
 - `my-ketchup`：总结这次会话里发生了什么，列出等你决定的事。
+- `my-show-me-your-work`：长时间或无人值守的任务记一份决策日志，结束时核对日志和会话记录。
 
 大部分技能改编自 [pstack](https://github.com/cursor/plugins/tree/main/pstack)，来源和许可证见 `NOTICE`。
 

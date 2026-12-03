@@ -8,6 +8,11 @@ Copied with small edits that remove Cursor- and pstack-specific references:
   skills/my-technical-writing, skills/my-unslop, skills/my-why
 
 Rewritten from pstack sources:
+  skills/my-no-comments          from skills/no-comments and agents/comment-sicko.md
+  skills/my-refactor             from skills/poteto-mode/playbooks/refactoring.md
+  skills/my-bug-fix              from skills/poteto-mode/playbooks/bug-fix.md
+  skills/my-interrogate          from skills/interrogate
+  skills/my-show-me-your-work    from skills/show-me-your-work
   skills/my-benchmark-checklist  from skills/benchmark-checklist
   skills/my-perf-issue           from skills/poteto-mode/playbooks/perf-issue.md
   skills/my-hillclimb            from skills/poteto-mode/playbooks/hillclimb.md
